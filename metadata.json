@@ -1,0 +1,6 @@
+{
+  "name": "ERP Papelaria",
+  "description": "Sistema ERP simples e didático para controle de estoque e registro de vendas de papelaria integrado ao Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
